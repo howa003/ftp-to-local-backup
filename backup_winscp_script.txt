@@ -1,0 +1,6 @@
+option batch abort
+option confirm off
+open ftpes://myusername:mypassword@myftpserver.com/
+synchronize local D:\MyLocalBackupFolder /MyFtpFolderToBackUp
+close
+exit
